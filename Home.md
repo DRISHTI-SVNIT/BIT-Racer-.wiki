@@ -10,15 +10,20 @@ Burn the hex file to your AVR microcontroller.
 
 # Circuit Connections
 
-Here, we are running the LCD in 4-bit mode.  
+Here, we are running the LCD in 8-bit mode.  
 The connections of the LCD are:  
+D0 PINB0   
+D1 PINB1  
+D2 PINB2  
+D3 PINB3  
 D4 PINB4   
 D5 PINB5  
 D6 PINB6  
 D7 PINB7  
-RS PINB0  
-RW PINB1  
-EN PINB2  
+RS PIND0  
+EN PIND1  
+  
+The RW pin is to be connected to ground(0V) because we are always writing to the LCD.    
 
 # Modifying
 
